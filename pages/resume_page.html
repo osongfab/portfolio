@@ -1,11 +1,166 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>My Resume</title>
+    <link rel="stylesheet" type="text/css" href="/styles/styles.css">
+
+
+    <!-- Below is a teaser of CSS so we can see the table - details in later lesson! -->
+    <style>
+        td,
+        th {
+            text-align: left;
+            padding-left: 20px;
+        }
+    </style>
 </head>
-<body>
-    
+
+<body id="p-resume-page">
+    <Header>
+        <!-- NAV BAR -->
+        <nav class="g-navbar">
+            <a href="#" aria-label="Home"><img src="/images/logo.png" alt=""></a>
+
+            <ul class="g-nav-links">
+                <li><a href="pages/resume_page.html">My Resume</a></li>
+                <li><a href="pages/resume_page.html">Web Apps</a></li>
+                <li><a href="pages/other_projects.html">Other Projects</a></li>
+                <li><a href="#contact" class="g-btn g-btn-dark">Connect with me</a></li>
+            </ul>
+        </nav>
+    </Header>
+    <main id="s-resume-main">
+        <section id="s-resume-header">
+            <div id="s-resume-image-container">
+                <img src="/images/res-prof.jpeg" alt="Profile Picture">
+            </div>
+            <div id="s-resume-header-text">
+                <h1>OSONG FABRICE</h1>
+                <div id="s-resume-summary">
+                    Dynamic IT student with strong research and technical skills, demonstrating effective
+                    problem-solving
+                    abilities. Detail-oriented with a proven capacity to quickly grasp new concepts and methodologies.
+                    Committed to delivering high-quality results in fast-paced environments. Eager to apply analytical
+                    skills to contribute to team success.
+                </div>
+            </div>
+        </section>
+        <section id="s-resume-content">
+            <section id="s-resume-info">
+                <div id="s-resume-contact">
+                    <h3>CONTACT INFO</h3>
+                    <span><i class="fa-solid fa-envelope fa-xl"></i> fabriceosong.ca@gmail.com</span><br>
+                    <span><i class="fa-solid fa-location-dot fa-xl"></i> Truro, NS B2N 1M5</span><br>
+                    <span><i class="fa-solid fa-phone fa-xl"></i> +1(506)-862-9238</span>
+                </div>
+                <!-- Education session -->
+                <div id="s-resume-education">
+                    <h3>EDUCATION</h3>
+                    <strong>Nova Scotia Community College</strong><br>
+                    <span><em>| 09/2026 to Present</em></span><br>
+                    <strong>Catholic University Institute of Buea</strong><br>
+                    <span><em>| 10/2019 to 7/2023</em></span>
+                    <br>
+                </div><br>
+                <!-- Skills session -->
+                <div id="s-resume-skills">
+                    <h3>SKILLS</h3>
+                    <table>
+                        <tr>
+                            <th>Skills</th>
+                            <th>Level</th>
+                        </tr>
+                        <tr>
+                            <td>Communication</td>
+                            <td>★★★</td>
+                        </tr>
+                        <tr>
+                            <td>Photoshop</td>
+                            <td>★★★★</td>
+                        </tr>
+                        <tr>
+                            <td>Critical thinking</td>
+                            <td>★★★★★</td>
+                        </tr>
+                        <tr>
+                            <td>Adaptability</td>
+                            <td>★★★★</td>
+                        </tr>
+                        <tr>
+                            <td>Photoshop</td>
+                            <td>★★★★</td>
+                        </tr>
+                        <tr>
+                            <td>Team collaboration</td>
+                            <td>★★★★</td>
+                        </tr>
+
+                    </table>
+                </div><br>
+            </section>
+            <section id="s-resume-details">
+                <!-- Work Experience session -->
+                <div id="resume-work-experience">
+                    <h3>WORK EXPERIENCE</h3>
+                    <span><strong>GRAPHIC DESIGNER</strong></span>
+                    <span> <em>| 09/2025 to 08/2026</em></span>
+                    <ul>
+                        <li>Created branding materials, including logos, brochures, and business cards, to establish
+                            cohesive
+                            brand
+                            identity.</li>
+                        <li> Designed visual content for marketing campaigns and social media platforms, enhancing
+                            audience
+                            engagement</li>
+                        <li>Utilized Adobe Creative Suite to produce high-quality graphics and illustrations</li>
+                        <li>Ensured brand consistency across all design materials and communications.</li>
+                        <li>Edited photographs for use in digital media platforms including web banners and social media
+                            posts.
+                        </li>
+                        <li>Managed multiple projects simultaneously, ensuring timely delivery under tight deadlines.
+                        </li>
+                    </ul><br>
+                    <span><strong>MANAGER/GENERAL HELP</strong></span>
+                    <span>| <em>09/2024 to 08/2025</em></span>
+                    <ul>
+                        <li>Helped open family restaurant and eventually took leadership role in management; involved
+                            consistent
+                            reinforcement of entrepreneurial and business skills</li>
+                        <li> Ongoing customer service, prepared and served food, assisted with business and
+                            administrative management, supervised and delegated all employees and employment
+                            related matters, web design, catering management, and finance and banking
+                        </li>
+                        <li>Consistent customer service, navigated complex personalities and client relationships,
+                            cleaned, prepared and served food, overnight bread baking, invoicing, and supplier relations
+                        </li>
+                        <li>Shared responsibility in every role as needed.</li>
+                    </ul>
+                </div><br>
+                <!-- Interests session -->
+                <div id="resume-interests">
+                    <h3>OTHER INTERESTS</h3>
+                    <ol>
+                        <li> Acoustic guitarist and mediocre pianist who loves live
+                            music-playing/writing/producing music for 10+ years</li>
+                        <li> Playing hockey, following the NHL, and studying hockey analytics. Wrote piece titled
+                            “Title” in
+                            popular
+                            hockey blog, discussing goaltender analytics and a team's goaltending issues.
+                        </li>
+                        <li> Producing hip hop music and DJ-ing. Opened for Toronto's “Prince of Hip Hop” Jazz Cartier
+                            and
+                            DJ-ed
+                            at
+                            the Hockey Hall of Fame.
+                        </li>
+                    </ol>
+                </div><br>
+            </section>
+        </section>
+    </main>
 </body>
+
 </html>
