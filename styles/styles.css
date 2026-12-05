@@ -235,6 +235,7 @@ textarea:focus {
     justify-content: space-between;
 }
 
+/* Contact section */
 #s-form-inputs {
     margin-bottom: 20px;
     display: flex;
@@ -259,6 +260,7 @@ textarea:focus {
     display: flex;
     gap: 20px;
 }
+/* Hero section */
 
 #p-home #s-hero {
     display: flex;
@@ -284,15 +286,11 @@ textarea:focus {
     margin-bottom: 34px;
 }
 
-#p-home #s-portfolio-stats #s-portfolio-stats-container {
-    width: 100%;
-}
-
+/* Portfolion stats */
 #p-home #s-portfolio-stats #s-portfolio-stats-container {
     display: flex;
     justify-content: space-between;
     color: var(--blue);
-    width: 100%;
     padding:40px 50px;
     align-items: start;
     border-radius: 10px;
@@ -319,6 +317,7 @@ textarea:focus {
     font-weight: 600;
 }
 
+/* About section*/
 #p-home #s-about {
     margin-bottom: 80px;
 }
@@ -327,12 +326,9 @@ textarea:focus {
     display: grid;
     grid-template-columns: 1fr 2fr;
     gap: 40px;
-    width: 100%;
-    max-width: 1200px;
     border-radius: 15px;
     background-color: var(--light-blue);
     padding: 30px 40px;
-    width: 100%;
 }
 
 #s-about-image-container {
@@ -346,11 +342,10 @@ textarea:focus {
     background-color: var(--navy);
 }
 
-
+/* Trusted Brands */
 #p-home #s-trusted-brands #s-trusted-brands-container {
     display: flex;
     flex-wrap: wrap;
-    width: 100%;
     gap: 50px;
     padding:40px 50px;
     align-items: start;
@@ -362,6 +357,7 @@ textarea:focus {
     height: 100px;
 }
 
+/* Review section */
 #s-review-rating {
     color: var(--blue);
     font-size: 1.3rem;
