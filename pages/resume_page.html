@@ -7,29 +7,22 @@
     <title>My Resume</title>
     <link rel="stylesheet" type="text/css" href="/styles/styles.css">
 
-
-    <!-- Below is a teaser of CSS so we can see the table - details in later lesson! -->
-    <style>
-        td,
-        th {
-            text-align: left;
-            padding-left: 20px;
-        }
-    </style>
 </head>
 
 <body id="p-resume-page">
-    <Header>
+    <Header class="g-header">
         <!-- NAV BAR -->
         <nav class="g-navbar">
-            <a href="#" aria-label="Home"><img src="/images/logo.png" alt=""></a>
-
-            <ul class="g-nav-links">
-                <li><a href="pages/resume_page.html">My Resume</a></li>
-                <li><a href="pages/resume_page.html">Web Apps</a></li>
-                <li><a href="pages/other_projects.html">Other Projects</a></li>
-                <li><a href="#contact" class="g-btn g-btn-dark">Connect with me</a></li>
-            </ul>
+            <div class="g-navbar-content">
+                <a href="/index.html" aria-label="Home"><img src="/images/logo.png" alt=""></a>
+                <ul class="g-nav-links">
+                    <li><a href="/index.html">Home</a></li>
+                    <li><a class="g-selected" >My Resume</a></li>
+                    <li><a href="web_app_sample_page.html">Web Apps</a></li>
+                    <li><a href="other_projects.html">Other Projects</a></li>
+                    <li><a href="/index.html#contact" class="g-btn g-btn-dark">Connect with me</a></li>
+                </ul>
+            </div>
         </nav>
     </Header>
     <main id="s-resume-main">

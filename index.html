@@ -9,20 +9,25 @@
 </head>
 
 <body id="p-home">
-    <header>
+    <header class="g-header">
         <!-- NAV BAR -->
         <nav class="g-navbar">
-            <a href="#" aria-label="Home"><img src="images/logo.png" alt=""></a>
-
-            <ul class="g-nav-links">
-                <li><a href="pages/resume_page.html">My Resume</a></li>
-                <li><a href="pages/web_app_sample_page.html">Web Apps</a></li>
-                <li><a href="pages/other_projects.html">Other Projects</a></li>
-                <li><a href="#contact" class="g-btn g-btn-dark">Connect with me</a></li>
-            </ul>
+            <div class="g-navbar-content">
+                <a href="/index.html" aria-label="Home"><img src="/images/logo.png" alt=""></a>
+                <ul class="g-nav-links">
+                    <li><a class="g-selected">Home</a></li>
+                    <li><a href="/pages/resume_page.html">My Resume</a></li>
+                    <li><a href="/pages/web_app_sample_page.html">Web Apps</a></li>
+                    <li><a href="/pages/other_projects.html">Other Projects</a></li>
+                    <li><a href="#contact" class="g-btn g-btn-dark">Connect with me</a></li>
+                </ul>
+            </div>
         </nav>
-
-        <!-- HERO -->
+       
+    </header>
+    
+    <main>
+         <!-- HERO -->
         <section id="s-hero">
             <div id="s-hero-text">
                 <h1>
@@ -35,8 +40,8 @@
                 <p>I help you increase conversion and performance in every possible way.</p>
 
                 <div id="s-hero-buttons">
-                    <a href="#portfolio" class="g-btn g-btn-dark">See my work</a>
-                    <a href="#contact" class="g-btn g-btn-light">See my Resume</a>
+                    <a href="/pages/web_app_sample_page.html" class="g-btn g-btn-dark">See my work</a>
+                    <a href="/pages/resume_page.html" class="g-btn g-btn-light">See my Resume</a>
                 </div>
             </div>
 
@@ -44,9 +49,25 @@
                 <img src="images/header-image.png" alt="Header image">
             </div>
         </section>
-    </header>
-    <main>
-        <section id="s-portfolio">
+        <section id="s-portfolio-stats">
+            <h2>My Portfolio</h2>
+            <div id="s-portfolio-stats-container">
+                <div id="s-portfolio-stats-item">
+                    <h1>3+</h1>
+                    <p>Experience Years</p>
+                </div>
+                <div id="s-portfolio-stats-item">
+                    <h1>50+</h1>
+                    <p>Projects Completed</p>
+                </div>
+                <div id="s-portfolio-stats-item">
+                    <h1>10+</h1>
+                    <p>Happy Clients</p>
+                </div>
+            </div>
+
+        </section>
+        <!-- <section id="s-portfolio">
             <div id="s-section-header">
                 <h2>My Portfolio</h2>
                 <a href="#contact" class="g-btn g-btn-light">See more</a>
@@ -59,11 +80,51 @@
                 </div>
             </div>
 
+        </section> -->
+        <section id="s-about">
+            <h2>About Me</h2>
+            <div id="s-about-content">
+                <div id="s-about-image-container">
+                    <img src="images/mee.jpeg" alt="About Me Image">
+                </div>
+
+                <div id="s-about-text">
+                    <p>Hello! I'm Osong Fabrice, a passionate web developer and designer. I specialize in creating
+                        visually appealing and user-friendly websites that help businesses grow and succeed. With a
+                        strong background in web development and design, I am dedicated to delivering high-quality
+                        solutions that exceed client expectations.</p>
+
+                    <h3> My Vision: </h3>
+                    <p>To build websites and designs that help businesses grow and succeed. I am a Web Developer and
+                        Designer with a passion for creating visually appealing and user-friendly websites.</p>
+
+                    <h3> My Goals: </h3>
+                    <p>To build websites and designs that help businesses grow and succeed. I am a Web Developer and
+                        Designer with a passion for creating visually appealing and user-friendly websites.</p>
+
+                    <h3> My Future Projects: </h3>
+                    <p>To build websites and designs that help businesses grow and succeed. I am a Web Developer and
+                        Designer with a passion for creating visually appealing and user-friendly websites.</p>
+
+                </div>
+            </div>
+        </section>
+        <section id="s-trusted-brands">
+            <h2>Trusted Brands</h2>
+            <div id="s-trusted-brands-container">
+                <img src="images/brand1.png" alt="Brand 1">
+                <img src="images/brand2.png" alt="Brand 2">
+                <img src="images/brand3.png" alt="Brand 3">
+                <img src="images/brand4.png" alt="Brand 4">
+                <img src="images/brand6.png" alt="Brand 6">
+                <img src="images/brand5.png" alt="Brand 5">
+                <img src="images/brand7.png" alt="Brand 7">
+                <img src="images/brand8.png" alt="Brand 8">
+            </div>
+
         </section>
         <section id="s-reviews">
-            <div id="s-section-header">
-                <h2>What My Clients Say</h2>
-            </div>
+            <h2>What My Clients Say</h2>
             <div id="s-review-list">
                 <div id="s-reviews-container">
                     <div id="s-review-rating">
@@ -145,9 +206,8 @@
                         <span id="#s-reviewer-position">- Position</span>
                     </div>
                 </div>
-              
-            </div>
 
+            </div>
 
         </section>
         <section id="contact">
@@ -207,5 +267,3 @@
 </body>
 
 </html>
-<!-- 
-        I build Websites and Designs that help Businesses Grow and Succeed. I am a Web Developer and Designer with a passion for creating visually appealing and user-friendly websites. With a strong background in web development and design, I specialize in crafting responsive and engaging digital experiences that drive results for businesses of all sizes. My expertise includes front-end development, UI/UX design, and optimizing websites for performance and accessibility. I am dedicated to delivering high-quality solutions that not only meet but exceed client expectations, helping them achieve their online goals and stand out in the digital landscape.   -->
