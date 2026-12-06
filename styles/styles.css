@@ -20,6 +20,10 @@ body {
     font-family: "Montserrat", sans-serif;
     font-weight: 400;
     font-style: normal;
+    display: grid;
+    grid-template-rows: auto 1fr auto;
+    /* header | main | footer */
+    margin: 0;
     color: var(--navy);
     background: var(--body-color);
     min-height: 100vh;
@@ -66,6 +70,13 @@ main {
     width: 100%;
     max-width: 1200px;
     justify-self: center;
+    padding: 0 20px;
+    min-width: 0;
+}
+
+th {
+    text-align: left;
+    padding-right: 20px;
 }
 
 button {
@@ -104,18 +115,20 @@ textarea:focus {
     top: 0;
     z-index: 1000;
 }
+
 .g-navbar {
     box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.05);
     background-color: var(--body-color);
     padding: 30px;
 }
+
 .g-navbar-content {
     width: 100%;
     max-width: 1200px;
     display: flex;
     flex-wrap: wrap;
     align-items: center;
-    justify-self:center;
+    justify-self: center;
     justify-content: space-between;
 }
 
@@ -175,7 +188,6 @@ textarea:focus {
     color: #fff;
 }
 
-
 .g-footer {
     box-sizing: border-box;
     background-color: var(--navy);
@@ -189,7 +201,7 @@ textarea:focus {
     display: flex;
     flex-wrap: wrap;
     align-items: center;
-    justify-self:center;
+    justify-self: center;
     justify-content: space-between;
 }
 
@@ -245,9 +257,8 @@ textarea:focus {
 }
 
 #s-contact-options {
-    display: flex;
-    /* grid-template-columns: 1fr 2fr; */
-    flex-wrap: wrap;
+    display: grid;
+    grid-template-columns: 1fr 2fr;
     gap: 20px;
     margin-bottom: 20px;
 }
@@ -262,6 +273,7 @@ textarea:focus {
     display: flex;
     gap: 20px;
 }
+
 /* Hero section */
 
 #p-home #s-hero {
@@ -275,10 +287,12 @@ textarea:focus {
     width: 100%;
     max-width: 1200px;
 }
+
 #p-home #s-hero-image {
     max-width: 500px;
     width: 100%;
 }
+
 
 
 #p-home #s-hero h1 span {
@@ -294,10 +308,16 @@ textarea:focus {
 
 /* Portfolion stats */
 #p-home #s-portfolio-stats #s-portfolio-stats-container {
-    display: flex;
+    text-align: center;
+    box-sizing: border-box;
+    flex: 1;
+    display: grid;
+    gap: 20px;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    /* flex-wrap: wrap; */
     justify-content: space-between;
     color: var(--blue);
-    padding:40px 50px;
+    padding: 40px 50px;
     align-items: start;
     border-radius: 10px;
     box-shadow: 0px 4px 10px rgba(114, 68, 68, 0.05);
@@ -338,8 +358,10 @@ textarea:focus {
 }
 
 #s-about-image-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
     border-radius: 15px;
-    object-fit: stretch;
     overflow: hidden;
     height: 100%;
     max-width: 400px;
@@ -353,17 +375,48 @@ textarea:focus {
     display: flex;
     flex-wrap: wrap;
     gap: 50px;
-    padding:40px 50px;
+    padding: 40px 50px;
     align-items: start;
     border-radius: 10px;
     box-shadow: 0px 4px 10px rgba(114, 68, 68, 0.05);
     background-color: #ffffff;
 }
+
 #p-home #s-trusted-brands #s-trusted-brands-container img {
-    height: 100px;
+    height: 70px;
+    max-height: 100px;
 }
 
 /* Review section */
+
+#p-home #s-review-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+#p-home #s-review-list #s-reviews-container {
+    display: flex;
+    flex-direction: column;
+    max-width: 320px;
+    padding: 10px 25px;
+    align-items: start;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgba(114, 68, 68, 0.05);
+    background-color: #ffffff;
+}
+
+#p-home #s-review-list #s-reviews-container #s-reviewer-info {
+    margin-top: 10px;
+    display: grid;
+    gap: 5px;
+    grid-template-columns: 1fr 2fr;
+    grid-template-rows: 1fr 1fr;
+    grid-template-areas:
+        "image name"
+        "image position";
+}
+
 #s-review-rating {
     color: var(--blue);
     font-size: 1.3rem;
@@ -415,46 +468,23 @@ textarea:focus {
 #p-home #contact {
     margin-bottom: 80px;
 }
+
 #p-home #s-portfolio-stats {
     margin-bottom: 80px;
 }
+
 #p-home #s-trusted-brands {
     margin-bottom: 80px;
 }
 
-#p-home #s-review-list {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 20px;
-}
-
-#p-home #s-review-list #s-reviews-container {
-    display: flex;
-    flex-direction: column;
-    max-width: 330px;
-    padding: 10px 25px;
-    align-items: start;
-    border-radius: 10px;
-    box-shadow: 0px 4px 10px rgba(114, 68, 68, 0.05);
-    background-color: #ffffff;
-}
-
-#p-home #s-review-list #s-reviews-container #s-reviewer-info {
-    margin-top: 10px;
-    display: grid;
-    gap: 5px;
-    grid-template-columns: 1fr 2fr;
-    grid-template-rows: 1fr 2fr;
-    grid-template-areas:
-        "image name"
-        "image position";
-}
 
 /*-------------------------------------------------------------  Resume Page Styling*/
 
 
 #s-resume-main {
-    padding: 0;
+    box-sizing: border-box;
+    flex: 1;
+    padding: 30px;
     background-color: white;
     margin: 50px 0;
     box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.05);
@@ -526,28 +556,28 @@ textarea:focus {
 }
 
 /*-------------------------------------------------------------  Web App Sample Page Styling*/
-#s-web-app-list {
-    display: flex;
-    flex-wrap: wrap;
+.g-projects-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 2fr));
     align-items: center;
-    justify-content: space-between;
-    gap: 20px;
+    gap: 1.2rem;
     padding: 20px 0 110px;
-    width: 100%;
     max-width: 1200px;
 }
+
 .g-app-card {
     padding: 20px;
-    width: 100%;
-    max-width: 550px;
+    max-width: 530px;
     background-color: white;
     box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.05);
     border-radius: 10px;
 }
+
 .g-app-card img {
     width: 100%;
     border-radius: 10px;
 }
+
 .g-app-card-tech-stacks {
     display: flex;
     flex-wrap: wrap;
@@ -555,18 +585,142 @@ textarea:focus {
     list-style: none;
     padding: 0;
 }
-.g-app-card-tech-stacks li{
-   background-color: var(--light-blue);
-   padding: 5px 10px;
-   border-radius: 8px;
+
+.g-app-card-tech-stacks li {
+    background-color: var(--light-blue);
+    padding: 5px 10px;
+    border-radius: 8px;
 }
 
-/* Responsive Styling */
-@media (max-width: 1200px) {
-  main {
-    padding: 0 30px;
-  }
-  /* .g-footer-content {
-    padding: 0 30px;
-  } */
+@media (max-width: 1144px) {
+    #p-home #s-hero {
+        flex-wrap: nowrap;
+    }
+
+    #s-hero-image {
+        flex: 0 1 80%;
+        width: auto;
+        min-width: 100px;
+        max-width: 350px;
+    }
+
+    #s-hero-image img {
+        display: block;
+        width: 100%;
+        height: 100%;
+    }
+}
+
+@media (max-width: 800px) {
+    #p-home #s-about #s-about-content {
+        grid-template-columns: auto;
+    }
+
+    #s-about-image-container {
+        max-width: 100%;
+    }
+
+    #s-about-image-container img {
+        height: 100%;
+        width: 100%;
+        object-fit: cover;
+        object-position: top;
+    }
+
+    .g-navbar-content {
+        justify-content: center;
+    }
+
+    .g-nav-links {
+        justify-content: center;
+        padding: 0;
+    }
+
+    #s-hero-buttons {
+        justify-content: center;
+    }
+
+    #s-hero-text {
+        justify-self: center;
+        text-align: center;
+    }
+
+    #s-hero-image {
+        width: 100%;
+    }
+
+    #p-home #s-hero p {
+        max-width: 100%;
+    }
+
+    #p-home #s-hero {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    #p-home #s-hero h1 {
+        font-size: 3rem;
+    }
+
+    #s-resume-image-container {
+        display: none;
+    }
+
+    #s-review-list {
+        justify-content: center;
+    }
+
+    #p-home #s-review-list #s-reviews-container {
+        max-width: 100%;
+    }
+
+    #s-contact-options {
+        grid-template-columns: auto;
+    }
+
+    #s-contact-options #s-contact-info p {
+        margin: 0;
+    }
+
+    .g-footer-content {
+        flex-direction: column;
+        /* justify-content: center; */
+    }
+
+    .g-footer-links {
+        justify-content: center;
+        padding: 0;
+    }
+
+    #p-home #s-portfolio-stats #s-portfolio-stats-container #s-portfolio-stats-item h1 {
+        font-size: 2.5rem;
+    }
+
+    #p-home #s-portfolio-stats #s-portfolio-stats-container #s-portfolio-stats-item p {
+        font-size: 1.2rem;
+    }
+
+    #s-resume-content {
+        flex-wrap: wrap;
+        gap: 0;
+    }
+
+    #s-resume-info {
+        display: flex;
+        justify-content: start;
+        flex-wrap: wrap;
+        gap: 20px;
+        width: 100%;
+        border-right: none;
+        border-bottom: 3px dotted var(--blue);
+        margin-bottom: 20px;
+        padding-bottom: 20px;
+    }
+
+}
+
+@media (max-width: 450px) {
+    #s-trusted-brands-container {
+        justify-content: center;
+    }
 }
