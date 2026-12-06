@@ -551,6 +551,7 @@ textarea:focus {
     margin-bottom: 40px;
     gap: 0px;
 }
+
 #s-resume-contact h2 {
     font-family: "exo", sans-serif;
     font-weight: 700;
@@ -724,6 +725,10 @@ textarea:focus {
         border-bottom: 3px dotted var(--blue);
         margin-bottom: 20px;
         padding-bottom: 20px;
+    }
+
+    .g-header {
+        position: static;
     }
 
 }
