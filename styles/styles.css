@@ -250,7 +250,7 @@ textarea:focus {
 }
 
 /* Contact section */
-#s-form-inputs {
+.g-form-inputs {
     margin-bottom: 20px;
     display: flex;
     flex-direction: column;
@@ -324,20 +324,20 @@ textarea:focus {
     background-color: #ffffff;
 }
 
-#p-home #s-portfolio-stats #s-portfolio-stats-container #s-portfolio-stats-item {
+#p-home #s-portfolio-stats #s-portfolio-stats-container .g-portfolio-stats-item {
     display: flex;
     flex-direction: column;
     align-items: center;
 }
 
-#p-home #s-portfolio-stats #s-portfolio-stats-container #s-portfolio-stats-item h1 {
+#p-home #s-portfolio-stats #s-portfolio-stats-container .g-portfolio-stats-item h1 {
     margin: 0;
     margin-bottom: 10px;
     line-height: 0.7;
     color: var(--blue);
 }
 
-#p-home #s-portfolio-stats #s-portfolio-stats-container #s-portfolio-stats-item p {
+#p-home #s-portfolio-stats #s-portfolio-stats-container .g-portfolio-stats-item p {
     margin: 0;
     font-size: 1.5rem;
     font-weight: 600;
@@ -395,7 +395,7 @@ textarea:focus {
     gap: 20px;
 }
 
-#p-home #s-review-list #s-reviews-container {
+#p-home #s-review-list .g-reviews-container {
     display: flex;
     flex-direction: column;
     max-width: 320px;
@@ -406,7 +406,7 @@ textarea:focus {
     background-color: #ffffff;
 }
 
-#p-home #s-review-list #s-reviews-container #s-reviewer-info {
+#p-home #s-review-list .g-reviews-container .g-reviewer-info {
     margin-top: 10px;
     display: grid;
     gap: 5px;
@@ -417,33 +417,33 @@ textarea:focus {
         "image position";
 }
 
-#s-review-rating {
+.g-review-rating {
     color: var(--blue);
     font-size: 1.3rem;
 }
 
-#s-reviewer-name {
+.g-reviewer-name {
     grid-area: name;
 }
 
-#s-reviewer-position {
+.g-reviewer-position {
     grid-area: position;
 }
 
-#p-home #s-review-list #s-reviews-container p {
+#p-home #s-review-list .g-reviews-container p {
     margin: 0;
     line-height: 1.2;
     font-size: 0.9rem;
 }
 
-#p-home #s-review-list #s-reviews-container span {
+#p-home #s-review-list .g-reviews-container span {
     color: var(--blue);
     line-height: 1.2;
     font-weight: 700;
     font-size: 0.9rem;
 }
 
-#s-review-image-container {
+.g-review-image-container {
     grid-area: image;
     max-width: 50px;
     width: 100%;
@@ -490,6 +490,7 @@ textarea:focus {
     box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.05);
     border-radius: 10px;
 }
+
 
 #s-resume-page-header {
     justify-self: center;
@@ -549,6 +550,14 @@ textarea:focus {
     flex-direction: column;
     margin-bottom: 40px;
     gap: 0px;
+}
+#s-resume-contact h2 {
+    font-family: "exo", sans-serif;
+    font-weight: 700;
+    font-size: 1.5rem;
+    line-height: 1.05;
+    color: var(--navy);
+    margin-bottom: 10px;
 }
 
 #s-resume-skills table tr td:nth-child(2) {
@@ -670,7 +679,7 @@ textarea:focus {
         justify-content: center;
     }
 
-    #p-home #s-review-list #s-reviews-container {
+    #p-home #s-review-list .g-reviews-container {
         max-width: 100%;
     }
 
@@ -692,11 +701,11 @@ textarea:focus {
         padding: 0;
     }
 
-    #p-home #s-portfolio-stats #s-portfolio-stats-container #s-portfolio-stats-item h1 {
+    #p-home #s-portfolio-stats #s-portfolio-stats-container .g-portfolio-stats-item h1 {
         font-size: 2.5rem;
     }
 
-    #p-home #s-portfolio-stats #s-portfolio-stats-container #s-portfolio-stats-item p {
+    #p-home #s-portfolio-stats #s-portfolio-stats-container .g-portfolio-stats-item p {
         font-size: 1.2rem;
     }
 
